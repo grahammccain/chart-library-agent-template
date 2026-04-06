@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "chart-library": {
+      "command": "python",
+      "args": ["-m", "chartlibrary_mcp"],
+      "env": {}
+    }
+  }
+}
